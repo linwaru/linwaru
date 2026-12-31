@@ -20,14 +20,6 @@ An independent, browser-based street racing project built with Three.js. Current
 
 [Watch the alpha preview ↗](https://www.youtube.com/watch?v=JSHuVEbLLo0)
 
-## Selected work
-
-| Project | What it does |
-| :--- | :--- |
-| [**AgnesBot**](https://github.com/Nomaryth/AgnesBot) | Discord tools and community experiences for Umamusume fans. |
-| [**FrontierHQ**](https://github.com/Axulogic/FrontierHQ) | Player tools, item data and guides for STALZONE. |
-| [**UmaCraft**](https://github.com/Axulogic/UmaCraft) | Minecraft server project focused on the Umamusume community. |
-
 ## Technical focus
 
 - **Game & interactive:** Three.js, real-time 3D and browser-based experiences
