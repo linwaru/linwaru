@@ -1,4 +1,4 @@
-<img align="right" width="140" src="assets/linwaru.png" alt="Lin's original mascot at a keyboard" />
+<img align="right" width="140" src="assets/lin-icon.jpg" alt="Lin's hand-drawn profile icon" />
 
 # I'm Lin.
 
